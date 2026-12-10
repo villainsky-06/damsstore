@@ -6,7 +6,7 @@ const os = require('os');
 const path = require('path');
 
 const env = process.env;
-const PORT = Number(env.PORT) || 3000;
+const PORT = process.env.PORT || 3000;
 const STORE_NAME = env.STORE_NAME || 'DAMSSTORE';
 const DB_FILE = path.join(__dirname, 'data', 'db.json');
 const AVATAR_MAX_CHARS = 400000; /* ±300 KB setelah base64 */
